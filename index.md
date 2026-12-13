@@ -54,7 +54,6 @@ See our [call for papers](cfp).
 - Alexandra Mendes, University of Porto
 - Bryan Parno, Amazon & CMU
 - Gabriel Poesia, University of Michigan
-- Neha Rungta, Amazon
 
 <hr>
 
